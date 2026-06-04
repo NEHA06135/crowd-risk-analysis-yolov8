@@ -1,0 +1,51 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.mp4
+yolov8n.pt
+
+# Unity
+Crowd_visualization/Library/
+Crowd_visualization/Temp/
+Crowd_visualization/Logs/
+Crowd_visualization/Obj/
+Crowd_visualization/Build/
+Crowd_visualization/UserSettings/
+Crowd_visualization/PackageCache/
