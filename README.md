@@ -1,4 +1,4 @@
-# CROWDGUARD AI-Crowd Risk Analysis Using YOLOv8 and Homography Mapping
+# CrowdGuard AI: Real-Time Crowd Risk Assessment and Public Safety Monitoring
 
 ## Overview
 
